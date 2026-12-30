@@ -47,3 +47,15 @@ a:hover { color: #ff8a3d; }
   border: 3px solid #f59628;
   box-shadow: 6px 6px 0 rgba(25, 10, 3, 0.6);
 }
+
+.entete {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.chibi {
+  height: clamp(56px, 12vw, 110px);
+  width: auto;
+}

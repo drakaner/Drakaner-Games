@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nom du jeu - Drakaner Studio</title>
+<meta name="description" content="Joue gratuitement à Nom du jeu dans ton navigateur.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .page-jeu { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+  .page-jeu h1 { text-align: center; }
+  .ecran { display: block; width: 100%; aspect-ratio: 16 / 9; border: 3px solid #f59628; background: #000; }
+  .bouton { display: block; margin: 16px auto; padding: 10px 24px; font: 700 1.2rem "Pixelify Sans", monospace;
+            color: #2a1005; background: #ffc832; border: 0; box-shadow: 4px 4px 0 #7a2e0c; cursor: pointer; }
+  .page-jeu .panneau { max-width: none; }
+  footer { text-align: center; padding: 24px; }
+</style>
+</head>
+<body>
+<main class="page-jeu">
+  <p><a href="index.html">← Tous les jeux</a></p>
+  <h1>Jeu des étoiles</h1>
+
+  <iframe id="jeu" class="ecran" src="love-player/index.html?g=etoiles.love&n=1" title="Attrape-étoiles" allow="fullscreen; autoplay; gamepad" allowfullscreen></iframe>
+  <button id="plein-ecran" class="bouton" type="button">Plein écran</button>
+
+  <section class="panneau">
+    <h2>Le jeu</h2>
+    <p>Décris ici ton jeu en quelques phrases : le but, l’univers, ce qui le rend amusant.</p>
+    <h2>Contrôles</h2>
+    <ul>
+      <li>Flèches : se déplacer</li>
+      <li>Espace : sauter</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <a href="mentions-legales.html">Mentions légales</a> ·
+  <a href="confidentialiter.html">Confidentialité</a>
+</footer>
+
+<script>
+  const jeu = document.getElementById("jeu");
+  document.getElementById("plein-ecran").addEventListener("click", () => {
+    if (jeu.requestFullscreen) jeu.requestFullscreen();
+    jeu.focus();
+  });
+</script>
+</body>
+</html>
